@@ -1,0 +1,16 @@
+Built a prototype to reduce repetitive bank reconciliation work for accounting teams.
+
+The demo matches synthetic bank statement lines to ledger entries using amount tolerance, date proximity and narration similarity — then separates confident suggestions from items that still need human review.
+
+Key principle: automation should speed up the first pass, not silently make accounting decisions. Every suggested match remains reviewable, and exceptions stay visible.
+
+The project includes:
+• Python fuzzy-matching workflow
+• Synthetic bank and ledger data
+• Match results and exception summary
+• Review-queue screenshot and dashboard
+• A client pilot proposal targeting a 60% reduction in reconciliation time
+
+AI-assisted drafting was manually checked by running the code and validating the matching rules and outputs. No real client or bank data was used.
+
+#DataAnalytics #Python #Accounting #Automation #FinTech #Reconciliation
